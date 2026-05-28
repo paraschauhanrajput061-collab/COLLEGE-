@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <div class="icon">🎓</div>
+      <h1>Grade Calculator</h1>
+      <p>Enter your marks to calculate your grade</p>
+    </div>
+
+    <div class="form-section">
+
+      <div class="subject-row">
+        <label>Subject 1</label>
+        <input type="number" id="s1" placeholder="Marks out of 100" min="0" max="100" />
+      </div>
+
+      <div class="subject-row">
+        <label>Subject 2</label>
+        <input type="number" id="s2" placeholder="Marks out of 100" min="0" max="100" />
+      </div>
+
+      <div class="subject-row">
+        <label>Subject 3</label>
+        <input type="number" id="s3" placeholder="Marks out of 100" min="0" max="100" />
+      </div>
+
+      <div class="subject-row">
+        <label>Subject 4</label>
+        <input type="number" id="s4" placeholder="Marks out of 100" min="0" max="100" />
+      </div>
+
+      <div class="subject-row">
+        <label>Subject 5</label>
+        <input type="number" id="s5" placeholder="Marks out of 100" min="0" max="100" />
+      </div>
+
+      <button onclick="calculate()">Calculate Grade</button>
+      <button class="reset-btn" onclick="reset()">Reset</button>
+
+    </div>
+
+    <div class="result-section" id="result" style="display:none;">
+      <div class="result-card">
+        <div class="result-row">
+          <span>Total Marks</span>
+          <strong id="total"></strong>
+        </div>
+        <div class="result-row">
+          <span>Percentage</span>
+          <strong id="percentage"></strong>
+        </div>
+        <div class="result-row">
+          <span>Grade</span>
+          <strong id="grade"></strong>
+        </div>
+        <div class="result-row">
+          <span>Result</span>
+          <strong id="status"></strong>
+        </div>
+      </div>
+      <div class="grade-badge" id="badge"></div>
+      <p class="remark" id="remark"></p>
+    </div>
+
+    <div class="grade-table">
+      <h3>📋 Grading Scale</h3>
+      <table>
+        <tr><th>Percentage</th><th>Grade</th><th>Remark</th></tr>
+        <tr><td>90% – 100%</td><td>A+</td><td>Outstanding</td></tr>
+        <tr><td>80% – 89%</td><td>A</td><td>Excellent</td></tr>
+        <tr><td>70% – 79%</td><td>B+</td><td>Very Good</td></tr>
+        <tr><td>60% – 69%</td><td>B</td><td>Good</td></tr>
+        <tr><td>50% – 59%</td><td>C</td><td>Average</td></tr>
+        <tr><td>40% – 49%</td><td>D</td><td>Below Average</td></tr>
+        <tr><td>Below 40%</td><td>F</td><td>Fail</td></tr>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
